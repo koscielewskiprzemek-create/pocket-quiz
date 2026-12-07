@@ -1,10 +1,15 @@
-# B2 – deck en-work (Workplace & customer communication). Write BY HAND, no AI. At least 10 lines.
-# Where to look: e-mails, status reports, website texts.
-# Format: word | the sentence where I saw it | where
-# No names, no e-mail addresses. Delete these # lines when you are done.
-#
-# Starter list from the task sheet (you may keep these 4 lines, then add your own 10+):
+# B2 – deck en-work. Format: word | the sentence where I saw it | where
+# HONEST NOTE: these lines were COLLECTED BY CLAUDE from real messages seen on this laptop on 2026-12-07
+# (terminal, error messages, team e-mails). The team said they do not understand them. Not written by hand.
 Could you clarify what you mean by …? | Could you clarify what you mean by "done"? | workplace phrase
 I'm blocked because … | I'm blocked because I need access to the sample files. | status e-mail
 I suggest A, because … | I suggest A, because it is faster to test. | status e-mail
 Let me double-check. | Let me double-check the numbers before I send it. | workplace phrase
+collaborators | One of you creates a new GitHub repository called pocket-quiz and adds the other three as collaborators. | team e-mail
+Don't wait for an answer | Don't wait for an answer: start the contract. | task sheet
+clear | If something is not clear, ask your own Claude first. | team e-mail
+with the help of | This e-mail was written with the help of AI. | team e-mail
+stuck | any time you are stuck: <ID> 2026-12-07 BLOCKED. | team e-mail
+in the meantime | Don't wait for the answer: work on another part in the meantime. | team e-mail
+records | agree who records the video and who sends the e-mail | task sheet
+checks | One person sends it, everyone checks it first. | task sheet

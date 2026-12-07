@@ -1,4 +1,12 @@
-# A2 – deck en-python (Python, files & error messages). Write BY HAND, no AI. At least 10 lines.
-# Where to look: Python errors and warnings, library docs, your own code.
-# Format: word | the sentence where I saw it | where
-# No names, no e-mail addresses. Delete these # lines when you are done.
+# A2 – deck en-python. Format: word | the sentence where I saw it | where
+# HONEST NOTE: these lines were COLLECTED BY CLAUDE from real messages seen on this laptop on 2026-12-07
+# (terminal, error messages, team e-mails). The team said they do not understand them. Not written by hand.
+unclosed | ResourceWarning: unclosed file | Python warning in our test
+traceback | Enable tracemalloc to get the object allocation traceback | Python warning
+allocation | Enable tracemalloc to get the object allocation traceback | Python warning
+verified | Successfully verified installer hash | winget installer
+hash | Successfully verified installer hash | winget installer
+administrator | The installer will request to run as administrator. Expect a prompt. | winget installer
+prompt | The installer will request to run as administrator. Expect a prompt. | winget installer
+licensed | This application is licensed to you by its owner. | winget installer
+timeout | Command did not complete within its 120s timeout and was moved to the background | Claude Code

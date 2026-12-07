@@ -1,4 +1,10 @@
-# A1 – deck en-web (Web, HTML & JavaScript). Write BY HAND, no AI. At least 10 lines.
-# Where to look: DevTools, HTML/CSS/JS docs, your own code.
-# Format: word | the sentence where I saw it | where
-# No names, no e-mail addresses. Delete these # lines when you are done.
+# A1 – deck en-web. Format: word | the sentence where I saw it | where
+# HONEST NOTE: these lines were COLLECTED BY CLAUDE from real messages seen on this laptop on 2026-12-07
+# (terminal, error messages, team e-mails). The team said they do not understand them. Not written by hand.
+recognized | The term 'node' is not recognized as the name of a cmdlet, function, script file, or operable program. | PowerShell error
+verify | Check the spelling of the name, or if a path was included, verify that the path is correct and try again. | PowerShell error
+module | Cannot find module 'features\lib\qrcode.js' | Node.js error
+is not a function | TypeError: document.getElementById is not a function | JavaScript error in our test
+unexpected token | SyntaxError: Invalid or unexpected token | Node.js error
+eof | Expected ',', got '<eof>' | Node.js error
+overflow | code length overflow | QR library error

@@ -1,0 +1,134 @@
+{
+  "deck": "en-python",
+  "title": "Python, files & error messages",
+  "owner": "A2",
+  "lang": "en",
+  "cards": [
+    {
+      "id": "en-python-001",
+      "front": "ResourceWarning: ___ file (= opened but never closed)",
+      "back": "unclosed",
+      "source": "unclosed | ResourceWarning: unclosed file | Python warning in our test",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-002",
+      "front": "What does \"unclosed\" mean?",
+      "back": "opened but never closed",
+      "source": "unclosed | ResourceWarning: unclosed file | Python warning in our test",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-003",
+      "front": "Enable tracemalloc to get the object allocation ___ (= the list of steps (function calls) that led to an error)",
+      "back": "traceback",
+      "source": "traceback | Enable tracemalloc to get the object allocation traceback | Python warning",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-004",
+      "front": "What does \"traceback\" mean?",
+      "back": "the list of steps (function calls) that led to an error",
+      "source": "traceback | Enable tracemalloc to get the object allocation traceback | Python warning",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-005",
+      "front": "Enable tracemalloc to get the object ___ traceback (= giving (reserving) a part of the computer's memory to something)",
+      "back": "allocation",
+      "source": "allocation | Enable tracemalloc to get the object allocation traceback | Python warning",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-006",
+      "front": "What does \"allocation\" mean?",
+      "back": "giving (reserving) a part of the computer's memory to something",
+      "source": "allocation | Enable tracemalloc to get the object allocation traceback | Python warning",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-007",
+      "front": "Successfully ___ installer hash (= checked and found correct)",
+      "back": "verified",
+      "source": "verified | Successfully verified installer hash | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-008",
+      "front": "What does \"verified\" mean?",
+      "back": "checked and found correct",
+      "source": "verified | Successfully verified installer hash | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-009",
+      "front": "Successfully verified installer ___ (= a short code made from a file; if the file changes, the code changes)",
+      "back": "hash",
+      "source": "hash | Successfully verified installer hash | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-010",
+      "front": "What does \"hash\" mean?",
+      "back": "a short code made from a file; if the file changes, the code changes",
+      "source": "hash | Successfully verified installer hash | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-011",
+      "front": "The installer will request to run as ___. Expect a prompt. (= a user who has full rights on the computer)",
+      "back": "administrator",
+      "source": "administrator | The installer will request to run as administrator. Expect a prompt. | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-012",
+      "front": "What does \"administrator\" mean?",
+      "back": "a user who has full rights on the computer",
+      "source": "administrator | The installer will request to run as administrator. Expect a prompt. | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-013",
+      "front": "The installer will request to run as administrator. Expect a ___. (= a small window or question that waits for your answer)",
+      "back": "prompt",
+      "source": "prompt | The installer will request to run as administrator. Expect a prompt. | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-014",
+      "front": "What does \"prompt\" mean?",
+      "back": "a small window or question that waits for your answer",
+      "source": "prompt | The installer will request to run as administrator. Expect a prompt. | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-015",
+      "front": "This application is ___ to you by its owner. (= you have official permission to use it)",
+      "back": "licensed",
+      "source": "licensed | This application is licensed to you by its owner. | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-016",
+      "front": "What does \"licensed\" mean?",
+      "back": "you have official permission to use it",
+      "source": "licensed | This application is licensed to you by its owner. | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-017",
+      "front": "Command did not complete within its 120s ___ and was moved to the background (= the longest time something may take before it is stopped)",
+      "back": "timeout",
+      "source": "timeout | Command did not complete within its 120s timeout and was moved to the background | Claude Code",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-018",
+      "front": "What does \"timeout\" mean?",
+      "back": "the longest time something may take before it is stopped",
+      "source": "timeout | Command did not complete within its 120s timeout and was moved to the background | Claude Code",
+      "type": "meaning"
+    }
+  ]
+}

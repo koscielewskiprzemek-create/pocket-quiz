@@ -1,0 +1,106 @@
+{
+  "deck": "en-web",
+  "title": "Web, HTML & JavaScript",
+  "owner": "A1",
+  "lang": "en",
+  "cards": [
+    {
+      "id": "en-web-001",
+      "front": "The term 'node' is not ___ as the name of a cmdlet, function, script file, or operable program. (= known and accepted by the computer)",
+      "back": "recognized",
+      "source": "recognized | The term 'node' is not recognized as the name of a cmdlet, function, script file, or operable program. | PowerShell error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-002",
+      "front": "What does \"recognized\" mean?",
+      "back": "known and accepted by the computer",
+      "source": "recognized | The term 'node' is not recognized as the name of a cmdlet, function, script file, or operable program. | PowerShell error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-web-003",
+      "front": "Check the spelling of the name, or if a path was included, ___ that the path is correct and try again. (= check that something is true or correct)",
+      "back": "verify",
+      "source": "verify | Check the spelling of the name, or if a path was included, verify that the path is correct and try again. | PowerShell error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-004",
+      "front": "What does \"verify\" mean?",
+      "back": "check that something is true or correct",
+      "source": "verify | Check the spelling of the name, or if a path was included, verify that the path is correct and try again. | PowerShell error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-web-005",
+      "front": "Cannot find ___ 'features\\lib\\qrcode.js' (= a file of code that another program can load and use)",
+      "back": "module",
+      "source": "module | Cannot find module 'features\\lib\\qrcode.js' | Node.js error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-006",
+      "front": "What does \"module\" mean?",
+      "back": "a file of code that another program can load and use",
+      "source": "module | Cannot find module 'features\\lib\\qrcode.js' | Node.js error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-web-007",
+      "front": "TypeError: document.getElementById ___ (= you tried to run (call) something, but it is not a function)",
+      "back": "is not a function",
+      "source": "is not a function | TypeError: document.getElementById is not a function | JavaScript error in our test",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-008",
+      "front": "What does \"is not a function\" mean?",
+      "back": "you tried to run (call) something, but it is not a function",
+      "source": "is not a function | TypeError: document.getElementById is not a function | JavaScript error in our test",
+      "type": "phrase"
+    },
+    {
+      "id": "en-web-009",
+      "front": "SyntaxError: Invalid or ___ (= a sign or word that the computer did not expect at this place in the code)",
+      "back": "unexpected token",
+      "source": "unexpected token | SyntaxError: Invalid or unexpected token | Node.js error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-010",
+      "front": "What does \"unexpected token\" mean?",
+      "back": "a sign or word that the computer did not expect at this place in the code",
+      "source": "unexpected token | SyntaxError: Invalid or unexpected token | Node.js error",
+      "type": "phrase"
+    },
+    {
+      "id": "en-web-011",
+      "front": "Expected ',', got '<___>' (= \"end of file\": the code stopped before it was finished)",
+      "back": "eof",
+      "source": "eof | Expected ',', got '<eof>' | Node.js error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-012",
+      "front": "What does \"eof\" mean?",
+      "back": "\"end of file\": the code stopped before it was finished",
+      "source": "eof | Expected ',', got '<eof>' | Node.js error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-web-013",
+      "front": "code length ___ (= too much data: it does not fit into the space)",
+      "back": "overflow",
+      "source": "overflow | code length overflow | QR library error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-014",
+      "front": "What does \"overflow\" mean?",
+      "back": "too much data: it does not fit into the space",
+      "source": "overflow | code length overflow | QR library error",
+      "type": "meaning"
+    }
+  ]
+}

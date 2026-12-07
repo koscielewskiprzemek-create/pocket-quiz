@@ -1,0 +1,7 @@
+Merge report: 4 deck(s) -> 74 card(s) in studio-dictionary.json
+
+DUPLICATES (same front and back, second one removed): 0
+
+CONFLICTS (same front, different back: the team decides): 0
+
+SAME WORD in different cards (kept, just check): 0

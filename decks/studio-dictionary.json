@@ -1,0 +1,526 @@
+{
+  "deck": "studio-dictionary",
+  "title": "Studio IT dictionary",
+  "owner": "team",
+  "lang": "en",
+  "cards": [
+    {
+      "id": "en-internet-001",
+      "front": "You are not ___ any GitHub hosts. (= signed in to a website or service with your account)",
+      "back": "logged into",
+      "source": "logged into | You are not logged into any GitHub hosts. | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-002",
+      "front": "What does \"logged into\" mean?",
+      "back": "signed in to a website or service with your account",
+      "source": "logged into | You are not logged into any GitHub hosts. | GitHub CLI",
+      "type": "phrasal"
+    },
+    {
+      "id": "en-internet-003",
+      "front": "You are not logged into any GitHub ___. (= servers (computers on a network) that give a service)",
+      "back": "hosts",
+      "source": "hosts | You are not logged into any GitHub hosts. | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-004",
+      "front": "What does \"hosts\" mean?",
+      "back": "servers (computers on a network) that give a service",
+      "source": "hosts | You are not logged into any GitHub hosts. | GitHub CLI",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-005",
+      "front": "Git operations ___: https (= the rules for how two computers talk to each other)",
+      "back": "protocol",
+      "source": "protocol | Git operations protocol: https | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-006",
+      "front": "What does \"protocol\" mean?",
+      "back": "the rules for how two computers talk to each other",
+      "source": "protocol | Git operations protocol: https | GitHub CLI",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-007",
+      "front": "___ scopes: 'gist', 'read:org', 'repo' (= a secret code that proves who you are to a service, like a key)",
+      "back": "Token",
+      "source": "Token | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-008",
+      "front": "What does \"Token\" mean?",
+      "back": "a secret code that proves who you are to a service, like a key",
+      "source": "Token | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-009",
+      "front": "Token ___: 'gist', 'read:org', 'repo' (= the things a token is allowed to do)",
+      "back": "scopes",
+      "source": "scopes | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-010",
+      "front": "What does \"scopes\" mean?",
+      "back": "the things a token is allowed to do",
+      "source": "scopes | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-011",
+      "front": "___ scope (= not enough)",
+      "back": "Insufficient",
+      "source": "Insufficient | Insufficient scope | Gmail connector error",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-012",
+      "front": "What does \"Insufficient\" mean?",
+      "back": "not enough",
+      "source": "Insufficient | Insufficient scope | Gmail connector error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-013",
+      "front": "code ___, message File not found (= HTTP status code: the server cannot find the file you asked for)",
+      "back": "404",
+      "source": "404 | code 404, message File not found | Python web server log",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-014",
+      "front": "What does \"404\" mean?",
+      "back": "HTTP status code: the server cannot find the file you asked for",
+      "source": "404 | code 404, message File not found | Python web server log",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-015",
+      "front": "\"GET /style.css HTTP/1.1\" ___ (= HTTP status code \"Not Modified\": the file did not change, so the browser uses its saved copy)",
+      "back": "304",
+      "source": "304 | \"GET /style.css HTTP/1.1\" 304 | Python web server log",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-016",
+      "front": "What does \"304\" mean?",
+      "back": "HTTP status code \"Not Modified\": the file did not change, so the browser uses its saved copy",
+      "source": "304 | \"GET /style.css HTTP/1.1\" 304 | Python web server log",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-017",
+      "front": "Ripgrep search ___ after 20 seconds. (= stopped because it took too long)",
+      "back": "timed out",
+      "source": "timed out | Ripgrep search timed out after 20 seconds. | Claude Code",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-018",
+      "front": "What does \"timed out\" mean?",
+      "back": "stopped because it took too long",
+      "source": "timed out | Ripgrep search timed out after 20 seconds. | Claude Code",
+      "type": "phrasal"
+    },
+    {
+      "id": "en-python-001",
+      "front": "ResourceWarning: ___ file (= opened but never closed)",
+      "back": "unclosed",
+      "source": "unclosed | ResourceWarning: unclosed file | Python warning in our test",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-002",
+      "front": "What does \"unclosed\" mean?",
+      "back": "opened but never closed",
+      "source": "unclosed | ResourceWarning: unclosed file | Python warning in our test",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-003",
+      "front": "Enable tracemalloc to get the object allocation ___ (= the list of steps (function calls) that led to an error)",
+      "back": "traceback",
+      "source": "traceback | Enable tracemalloc to get the object allocation traceback | Python warning",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-004",
+      "front": "What does \"traceback\" mean?",
+      "back": "the list of steps (function calls) that led to an error",
+      "source": "traceback | Enable tracemalloc to get the object allocation traceback | Python warning",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-005",
+      "front": "Enable tracemalloc to get the object ___ traceback (= giving (reserving) a part of the computer's memory to something)",
+      "back": "allocation",
+      "source": "allocation | Enable tracemalloc to get the object allocation traceback | Python warning",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-006",
+      "front": "What does \"allocation\" mean?",
+      "back": "giving (reserving) a part of the computer's memory to something",
+      "source": "allocation | Enable tracemalloc to get the object allocation traceback | Python warning",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-007",
+      "front": "Successfully ___ installer hash (= checked and found correct)",
+      "back": "verified",
+      "source": "verified | Successfully verified installer hash | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-008",
+      "front": "What does \"verified\" mean?",
+      "back": "checked and found correct",
+      "source": "verified | Successfully verified installer hash | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-009",
+      "front": "Successfully verified installer ___ (= a short code made from a file; if the file changes, the code changes)",
+      "back": "hash",
+      "source": "hash | Successfully verified installer hash | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-010",
+      "front": "What does \"hash\" mean?",
+      "back": "a short code made from a file; if the file changes, the code changes",
+      "source": "hash | Successfully verified installer hash | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-011",
+      "front": "The installer will request to run as ___. Expect a prompt. (= a user who has full rights on the computer)",
+      "back": "administrator",
+      "source": "administrator | The installer will request to run as administrator. Expect a prompt. | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-012",
+      "front": "What does \"administrator\" mean?",
+      "back": "a user who has full rights on the computer",
+      "source": "administrator | The installer will request to run as administrator. Expect a prompt. | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-013",
+      "front": "The installer will request to run as administrator. Expect a ___. (= a small window or question that waits for your answer)",
+      "back": "prompt",
+      "source": "prompt | The installer will request to run as administrator. Expect a prompt. | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-014",
+      "front": "What does \"prompt\" mean?",
+      "back": "a small window or question that waits for your answer",
+      "source": "prompt | The installer will request to run as administrator. Expect a prompt. | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-015",
+      "front": "This application is ___ to you by its owner. (= you have official permission to use it)",
+      "back": "licensed",
+      "source": "licensed | This application is licensed to you by its owner. | winget installer",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-016",
+      "front": "What does \"licensed\" mean?",
+      "back": "you have official permission to use it",
+      "source": "licensed | This application is licensed to you by its owner. | winget installer",
+      "type": "meaning"
+    },
+    {
+      "id": "en-python-017",
+      "front": "Command did not complete within its 120s ___ and was moved to the background (= the longest time something may take before it is stopped)",
+      "back": "timeout",
+      "source": "timeout | Command did not complete within its 120s timeout and was moved to the background | Claude Code",
+      "type": "gap"
+    },
+    {
+      "id": "en-python-018",
+      "front": "What does \"timeout\" mean?",
+      "back": "the longest time something may take before it is stopped",
+      "source": "timeout | Command did not complete within its 120s timeout and was moved to the background | Claude Code",
+      "type": "meaning"
+    },
+    {
+      "id": "en-web-001",
+      "front": "The term 'node' is not ___ as the name of a cmdlet, function, script file, or operable program. (= known and accepted by the computer)",
+      "back": "recognized",
+      "source": "recognized | The term 'node' is not recognized as the name of a cmdlet, function, script file, or operable program. | PowerShell error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-002",
+      "front": "What does \"recognized\" mean?",
+      "back": "known and accepted by the computer",
+      "source": "recognized | The term 'node' is not recognized as the name of a cmdlet, function, script file, or operable program. | PowerShell error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-web-003",
+      "front": "Check the spelling of the name, or if a path was included, ___ that the path is correct and try again. (= check that something is true or correct)",
+      "back": "verify",
+      "source": "verify | Check the spelling of the name, or if a path was included, verify that the path is correct and try again. | PowerShell error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-004",
+      "front": "What does \"verify\" mean?",
+      "back": "check that something is true or correct",
+      "source": "verify | Check the spelling of the name, or if a path was included, verify that the path is correct and try again. | PowerShell error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-web-005",
+      "front": "Cannot find ___ 'features\\lib\\qrcode.js' (= a file of code that another program can load and use)",
+      "back": "module",
+      "source": "module | Cannot find module 'features\\lib\\qrcode.js' | Node.js error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-006",
+      "front": "What does \"module\" mean?",
+      "back": "a file of code that another program can load and use",
+      "source": "module | Cannot find module 'features\\lib\\qrcode.js' | Node.js error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-web-007",
+      "front": "TypeError: document.getElementById ___ (= you tried to run (call) something, but it is not a function)",
+      "back": "is not a function",
+      "source": "is not a function | TypeError: document.getElementById is not a function | JavaScript error in our test",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-008",
+      "front": "What does \"is not a function\" mean?",
+      "back": "you tried to run (call) something, but it is not a function",
+      "source": "is not a function | TypeError: document.getElementById is not a function | JavaScript error in our test",
+      "type": "phrase"
+    },
+    {
+      "id": "en-web-009",
+      "front": "SyntaxError: Invalid or ___ (= a sign or word that the computer did not expect at this place in the code)",
+      "back": "unexpected token",
+      "source": "unexpected token | SyntaxError: Invalid or unexpected token | Node.js error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-010",
+      "front": "What does \"unexpected token\" mean?",
+      "back": "a sign or word that the computer did not expect at this place in the code",
+      "source": "unexpected token | SyntaxError: Invalid or unexpected token | Node.js error",
+      "type": "phrase"
+    },
+    {
+      "id": "en-web-011",
+      "front": "Expected ',', got '<___>' (= \"end of file\": the code stopped before it was finished)",
+      "back": "eof",
+      "source": "eof | Expected ',', got '<eof>' | Node.js error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-012",
+      "front": "What does \"eof\" mean?",
+      "back": "\"end of file\": the code stopped before it was finished",
+      "source": "eof | Expected ',', got '<eof>' | Node.js error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-web-013",
+      "front": "code length ___ (= too much data: it does not fit into the space)",
+      "back": "overflow",
+      "source": "overflow | code length overflow | QR library error",
+      "type": "gap"
+    },
+    {
+      "id": "en-web-014",
+      "front": "What does \"overflow\" mean?",
+      "back": "too much data: it does not fit into the space",
+      "source": "overflow | code length overflow | QR library error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-001",
+      "front": "Could you ___ what you mean by \"done\"? (= make something easier to understand by explaining it more)",
+      "back": "clarify",
+      "source": "Could you clarify what you mean by …? | Could you clarify what you mean by \"done\"? | workplace phrase",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-002",
+      "front": "What does \"clarify\" mean?",
+      "back": "make something easier to understand by explaining it more",
+      "source": "Could you clarify what you mean by …? | Could you clarify what you mean by \"done\"? | workplace phrase",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-003",
+      "front": "I'm ___ because I need access to the sample files. (= I cannot continue my work because something is missing)",
+      "back": "blocked",
+      "source": "I'm blocked because … | I'm blocked because I need access to the sample files. | status e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-004",
+      "front": "What does \"blocked\" mean?",
+      "back": "I cannot continue my work because something is missing",
+      "source": "I'm blocked because … | I'm blocked because I need access to the sample files. | status e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-005",
+      "front": "I ___ A, because it is faster to test. (= give an idea for others to think about)",
+      "back": "suggest",
+      "source": "I suggest A, because … | I suggest A, because it is faster to test. | status e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-006",
+      "front": "What does \"suggest\" mean?",
+      "back": "give an idea for others to think about",
+      "source": "I suggest A, because … | I suggest A, because it is faster to test. | status e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-007",
+      "front": "Let me ___ the numbers before I send it. (= check something again to be sure it is right)",
+      "back": "double-check",
+      "source": "Let me double-check. | Let me double-check the numbers before I send it. | workplace phrase",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-008",
+      "front": "What does \"double-check\" mean?",
+      "back": "check something again to be sure it is right",
+      "source": "Let me double-check. | Let me double-check the numbers before I send it. | workplace phrase",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-009",
+      "front": "One of you creates a new GitHub repository called pocket-quiz and adds the other three as ___. (= people who work together on the same project)",
+      "back": "collaborators",
+      "source": "collaborators | One of you creates a new GitHub repository called pocket-quiz and adds the other three as collaborators. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-010",
+      "front": "What does \"collaborators\" mean?",
+      "back": "people who work together on the same project",
+      "source": "collaborators | One of you creates a new GitHub repository called pocket-quiz and adds the other three as collaborators. | team e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-011",
+      "front": "___: start the contract. (= continue your work now; the reply can come later)",
+      "back": "Don't wait for an answer",
+      "source": "Don't wait for an answer | Don't wait for an answer: start the contract. | task sheet",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-012",
+      "front": "What does \"Don't wait for an answer\" mean?",
+      "back": "continue your work now; the reply can come later",
+      "source": "Don't wait for an answer | Don't wait for an answer: start the contract. | task sheet",
+      "type": "phrase"
+    },
+    {
+      "id": "en-work-013",
+      "front": "If something is not ___, ask your own Claude first. (= easy to understand)",
+      "back": "clear",
+      "source": "clear | If something is not clear, ask your own Claude first. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-014",
+      "front": "What does \"clear\" mean?",
+      "back": "easy to understand",
+      "source": "clear | If something is not clear, ask your own Claude first. | team e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-015",
+      "front": "This e-mail was written ___ AI. (= using someone or something to help you do it)",
+      "back": "with the help of",
+      "source": "with the help of | This e-mail was written with the help of AI. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-016",
+      "front": "What does \"with the help of\" mean?",
+      "back": "using someone or something to help you do it",
+      "source": "with the help of | This e-mail was written with the help of AI. | team e-mail",
+      "type": "phrase"
+    },
+    {
+      "id": "en-work-017",
+      "front": "any time you are ___: <ID> 2026-12-07 BLOCKED. (= you cannot continue because of a problem)",
+      "back": "stuck",
+      "source": "stuck | any time you are stuck: <ID> 2026-12-07 BLOCKED. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-018",
+      "front": "What does \"stuck\" mean?",
+      "back": "you cannot continue because of a problem",
+      "source": "stuck | any time you are stuck: <ID> 2026-12-07 BLOCKED. | team e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-019",
+      "front": "Don't wait for the answer: work on another part ___. (= during the time while you wait for something)",
+      "back": "in the meantime",
+      "source": "in the meantime | Don't wait for the answer: work on another part in the meantime. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-020",
+      "front": "What does \"in the meantime\" mean?",
+      "back": "during the time while you wait for something",
+      "source": "in the meantime | Don't wait for the answer: work on another part in the meantime. | team e-mail",
+      "type": "phrase"
+    },
+    {
+      "id": "en-work-021",
+      "front": "agree who ___ the video and who sends the e-mail (= makes a video or sound file)",
+      "back": "records",
+      "source": "records | agree who records the video and who sends the e-mail | task sheet",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-022",
+      "front": "What does \"records\" mean?",
+      "back": "makes a video or sound file",
+      "source": "records | agree who records the video and who sends the e-mail | task sheet",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-023",
+      "front": "One person sends it, everyone ___ it first. (= looks at it carefully to find mistakes)",
+      "back": "checks",
+      "source": "checks | One person sends it, everyone checks it first. | task sheet",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-024",
+      "front": "What does \"checks\" mean?",
+      "back": "looks at it carefully to find mistakes",
+      "source": "checks | One person sends it, everyone checks it first. | task sheet",
+      "type": "meaning"
+    }
+  ]
+}

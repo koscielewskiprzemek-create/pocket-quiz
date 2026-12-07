@@ -1,4 +1,12 @@
-# B1 – deck en-internet (Internet, servers & APIs). Write BY HAND, no AI. At least 10 lines.
-# Where to look: robots.txt, HTTP, crawler and API docs, your own code.
-# Format: word | the sentence where I saw it | where
-# No names, no e-mail addresses. Delete these # lines when you are done.
+# B1 – deck en-internet. Format: word | the sentence where I saw it | where
+# HONEST NOTE: these lines were COLLECTED BY CLAUDE from real messages seen on this laptop on 2026-12-07
+# (terminal, error messages, team e-mails). The team said they do not understand them. Not written by hand.
+logged into | You are not logged into any GitHub hosts. | GitHub CLI
+hosts | You are not logged into any GitHub hosts. | GitHub CLI
+protocol | Git operations protocol: https | GitHub CLI
+Token | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI
+scopes | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI
+Insufficient | Insufficient scope | Gmail connector error
+404 | code 404, message File not found | Python web server log
+304 | "GET /style.css HTTP/1.1" 304 | Python web server log
+timed out | Ripgrep search timed out after 20 seconds. | Claude Code

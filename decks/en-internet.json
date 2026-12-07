@@ -1,0 +1,134 @@
+{
+  "deck": "en-internet",
+  "title": "Internet, servers & APIs",
+  "owner": "B1",
+  "lang": "en",
+  "cards": [
+    {
+      "id": "en-internet-001",
+      "front": "You are not ___ any GitHub hosts. (= signed in to a website or service with your account)",
+      "back": "logged into",
+      "source": "logged into | You are not logged into any GitHub hosts. | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-002",
+      "front": "What does \"logged into\" mean?",
+      "back": "signed in to a website or service with your account",
+      "source": "logged into | You are not logged into any GitHub hosts. | GitHub CLI",
+      "type": "phrasal"
+    },
+    {
+      "id": "en-internet-003",
+      "front": "You are not logged into any GitHub ___. (= servers (computers on a network) that give a service)",
+      "back": "hosts",
+      "source": "hosts | You are not logged into any GitHub hosts. | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-004",
+      "front": "What does \"hosts\" mean?",
+      "back": "servers (computers on a network) that give a service",
+      "source": "hosts | You are not logged into any GitHub hosts. | GitHub CLI",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-005",
+      "front": "Git operations ___: https (= the rules for how two computers talk to each other)",
+      "back": "protocol",
+      "source": "protocol | Git operations protocol: https | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-006",
+      "front": "What does \"protocol\" mean?",
+      "back": "the rules for how two computers talk to each other",
+      "source": "protocol | Git operations protocol: https | GitHub CLI",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-007",
+      "front": "___ scopes: 'gist', 'read:org', 'repo' (= a secret code that proves who you are to a service, like a key)",
+      "back": "Token",
+      "source": "Token | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-008",
+      "front": "What does \"Token\" mean?",
+      "back": "a secret code that proves who you are to a service, like a key",
+      "source": "Token | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-009",
+      "front": "Token ___: 'gist', 'read:org', 'repo' (= the things a token is allowed to do)",
+      "back": "scopes",
+      "source": "scopes | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-010",
+      "front": "What does \"scopes\" mean?",
+      "back": "the things a token is allowed to do",
+      "source": "scopes | Token scopes: 'gist', 'read:org', 'repo' | GitHub CLI",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-011",
+      "front": "___ scope (= not enough)",
+      "back": "Insufficient",
+      "source": "Insufficient | Insufficient scope | Gmail connector error",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-012",
+      "front": "What does \"Insufficient\" mean?",
+      "back": "not enough",
+      "source": "Insufficient | Insufficient scope | Gmail connector error",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-013",
+      "front": "code ___, message File not found (= HTTP status code: the server cannot find the file you asked for)",
+      "back": "404",
+      "source": "404 | code 404, message File not found | Python web server log",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-014",
+      "front": "What does \"404\" mean?",
+      "back": "HTTP status code: the server cannot find the file you asked for",
+      "source": "404 | code 404, message File not found | Python web server log",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-015",
+      "front": "\"GET /style.css HTTP/1.1\" ___ (= HTTP status code \"Not Modified\": the file did not change, so the browser uses its saved copy)",
+      "back": "304",
+      "source": "304 | \"GET /style.css HTTP/1.1\" 304 | Python web server log",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-016",
+      "front": "What does \"304\" mean?",
+      "back": "HTTP status code \"Not Modified\": the file did not change, so the browser uses its saved copy",
+      "source": "304 | \"GET /style.css HTTP/1.1\" 304 | Python web server log",
+      "type": "meaning"
+    },
+    {
+      "id": "en-internet-017",
+      "front": "Ripgrep search ___ after 20 seconds. (= stopped because it took too long)",
+      "back": "timed out",
+      "source": "timed out | Ripgrep search timed out after 20 seconds. | Claude Code",
+      "type": "gap"
+    },
+    {
+      "id": "en-internet-018",
+      "front": "What does \"timed out\" mean?",
+      "back": "stopped because it took too long",
+      "source": "timed out | Ripgrep search timed out after 20 seconds. | Claude Code",
+      "type": "phrasal"
+    }
+  ]
+}

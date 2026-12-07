@@ -1,0 +1,176 @@
+{
+  "deck": "en-work",
+  "title": "Workplace & customer communication",
+  "owner": "B2",
+  "lang": "en",
+  "cards": [
+    {
+      "id": "en-work-001",
+      "front": "Could you ___ what you mean by \"done\"? (= make something easier to understand by explaining it more)",
+      "back": "clarify",
+      "source": "Could you clarify what you mean by …? | Could you clarify what you mean by \"done\"? | workplace phrase",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-002",
+      "front": "What does \"clarify\" mean?",
+      "back": "make something easier to understand by explaining it more",
+      "source": "Could you clarify what you mean by …? | Could you clarify what you mean by \"done\"? | workplace phrase",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-003",
+      "front": "I'm ___ because I need access to the sample files. (= I cannot continue my work because something is missing)",
+      "back": "blocked",
+      "source": "I'm blocked because … | I'm blocked because I need access to the sample files. | status e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-004",
+      "front": "What does \"blocked\" mean?",
+      "back": "I cannot continue my work because something is missing",
+      "source": "I'm blocked because … | I'm blocked because I need access to the sample files. | status e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-005",
+      "front": "I ___ A, because it is faster to test. (= give an idea for others to think about)",
+      "back": "suggest",
+      "source": "I suggest A, because … | I suggest A, because it is faster to test. | status e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-006",
+      "front": "What does \"suggest\" mean?",
+      "back": "give an idea for others to think about",
+      "source": "I suggest A, because … | I suggest A, because it is faster to test. | status e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-007",
+      "front": "Let me ___ the numbers before I send it. (= check something again to be sure it is right)",
+      "back": "double-check",
+      "source": "Let me double-check. | Let me double-check the numbers before I send it. | workplace phrase",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-008",
+      "front": "What does \"double-check\" mean?",
+      "back": "check something again to be sure it is right",
+      "source": "Let me double-check. | Let me double-check the numbers before I send it. | workplace phrase",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-009",
+      "front": "One of you creates a new GitHub repository called pocket-quiz and adds the other three as ___. (= people who work together on the same project)",
+      "back": "collaborators",
+      "source": "collaborators | One of you creates a new GitHub repository called pocket-quiz and adds the other three as collaborators. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-010",
+      "front": "What does \"collaborators\" mean?",
+      "back": "people who work together on the same project",
+      "source": "collaborators | One of you creates a new GitHub repository called pocket-quiz and adds the other three as collaborators. | team e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-011",
+      "front": "___: start the contract. (= continue your work now; the reply can come later)",
+      "back": "Don't wait for an answer",
+      "source": "Don't wait for an answer | Don't wait for an answer: start the contract. | task sheet",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-012",
+      "front": "What does \"Don't wait for an answer\" mean?",
+      "back": "continue your work now; the reply can come later",
+      "source": "Don't wait for an answer | Don't wait for an answer: start the contract. | task sheet",
+      "type": "phrase"
+    },
+    {
+      "id": "en-work-013",
+      "front": "If something is not ___, ask your own Claude first. (= easy to understand)",
+      "back": "clear",
+      "source": "clear | If something is not clear, ask your own Claude first. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-014",
+      "front": "What does \"clear\" mean?",
+      "back": "easy to understand",
+      "source": "clear | If something is not clear, ask your own Claude first. | team e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-015",
+      "front": "This e-mail was written ___ AI. (= using someone or something to help you do it)",
+      "back": "with the help of",
+      "source": "with the help of | This e-mail was written with the help of AI. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-016",
+      "front": "What does \"with the help of\" mean?",
+      "back": "using someone or something to help you do it",
+      "source": "with the help of | This e-mail was written with the help of AI. | team e-mail",
+      "type": "phrase"
+    },
+    {
+      "id": "en-work-017",
+      "front": "any time you are ___: <ID> 2026-12-07 BLOCKED. (= you cannot continue because of a problem)",
+      "back": "stuck",
+      "source": "stuck | any time you are stuck: <ID> 2026-12-07 BLOCKED. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-018",
+      "front": "What does \"stuck\" mean?",
+      "back": "you cannot continue because of a problem",
+      "source": "stuck | any time you are stuck: <ID> 2026-12-07 BLOCKED. | team e-mail",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-019",
+      "front": "Don't wait for the answer: work on another part ___. (= during the time while you wait for something)",
+      "back": "in the meantime",
+      "source": "in the meantime | Don't wait for the answer: work on another part in the meantime. | team e-mail",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-020",
+      "front": "What does \"in the meantime\" mean?",
+      "back": "during the time while you wait for something",
+      "source": "in the meantime | Don't wait for the answer: work on another part in the meantime. | team e-mail",
+      "type": "phrase"
+    },
+    {
+      "id": "en-work-021",
+      "front": "agree who ___ the video and who sends the e-mail (= makes a video or sound file)",
+      "back": "records",
+      "source": "records | agree who records the video and who sends the e-mail | task sheet",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-022",
+      "front": "What does \"records\" mean?",
+      "back": "makes a video or sound file",
+      "source": "records | agree who records the video and who sends the e-mail | task sheet",
+      "type": "meaning"
+    },
+    {
+      "id": "en-work-023",
+      "front": "One person sends it, everyone ___ it first. (= looks at it carefully to find mistakes)",
+      "back": "checks",
+      "source": "checks | One person sends it, everyone checks it first. | task sheet",
+      "type": "gap"
+    },
+    {
+      "id": "en-work-024",
+      "front": "What does \"checks\" mean?",
+      "back": "looks at it carefully to find mistakes",
+      "source": "checks | One person sends it, everyone checks it first. | task sheet",
+      "type": "meaning"
+    }
+  ]
+}

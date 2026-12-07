@@ -1,66 +1,98 @@
-# E-mail templates (to [mentor e-mail]). You fill in, you send. Claude never sends.
+# E-mail drafts (to [mentor e-mail]). You check, you fill in the (YOU WRITE) parts, you send.
+# Claude never sends e-mails.
 
----
-## TEAM 2026-12-07 IDEAS  (one e-mail from the team)
+======================================================================
+## Subject: TEAM 2026-12-07 IDEAS   (one e-mail from the team)
 
 Hi Andris,
 
-Here is our final table from the brainstorm:
+Here is our final table from the brainstorm. We kept the starting proposal from the task sheet.
 
 | Intern | Deck | Feature |
 |---|---|---|
-| A1 | en-web | Study pet |
-| A2 | en-python | Deck tools |
-| B1 | en-internet | QR share |
-| B2 | en-work | Design |
+| A1 | en-web – Web, HTML & JavaScript | Study pet (features/pet.js) |
+| A2 | en-python – Python, files & error messages | Deck tools (tools/deck.py) |
+| B1 | en-internet – Internet, servers & APIs | QR share (features/qr.js) |
+| B2 | en-work – Workplace & customer communication | Design (style.css) |
 
-Repo: <link>
+Repo: (link – the repo is not on GitHub yet)
 All ideas, votes and rejected ideas: IDEAS.md in the repo.
 
----
-## <ID> 2026-12-07 AM  (each person, when you go to lunch)
+======================================================================
+## Subject: A1 2026-12-07 PM
 
 DONE:
-- 
-NEXT:
-- 
-
----
-## <ID> 2026-12-07 PM  (each person, 14:50–15:00)
-
-DONE:
-- My deck: <deck-id>, <number> cards
-- My feature: <name>. I know it works because <how you tested it>
+- Team: Hungarian survival deck, 24 cards, each with the exact source line. The app works on a phone (pocket-quiz.html, offline).
+- My deck: en-web – not done yet (0 cards): the word list is still empty.
+- My feature: Study pet (features/pet.js). It grows one stage after every 5 "I knew it" and is sad after 2 days without study. I know it works because I answered "I knew it" 5 times and the button said "Your pet grew", and 6 automatic tests pass (one uses a fake date for the sad pet).
 DID MYSELF WITHOUT AI:
-- (you write this: your word list, your brainstorm ideas, ...)
+- (YOU WRITE)
 WHAT I LEARNED:
-- (you write this: one sentence about the contract or the brainstorm)
+- (YOU WRITE: one sentence about the contract or the brainstorm)
 
----
-## TEAM 2026-12-07 DEMO  (one e-mail from the team, by 16:30)
+======================================================================
+## Subject: A2 2026-12-07 PM
 
-Attachment: screen recording (max 1 min) or 3 screenshots from a phone:
-the Hungarian deck, the studio dictionary, every feature that works. No faces, names or voices.
+DONE:
+- Team: Hungarian survival deck, 24 cards, each with the exact source line. The app works on a phone (pocket-quiz.html, offline).
+- My deck: en-python – not done yet (0 cards): the word list is still empty.
+- My feature: Deck tools (tools/deck.py): validate, merge, build. I know it works because "python -m unittest discover tests" runs 12 tests OK, a deck with an empty source makes validate FAIL, and build made pocket-quiz.html that works on the phone.
+DID MYSELF WITHOUT AI:
+- (YOU WRITE)
+WHAT I LEARNED:
+- (YOU WRITE: one sentence about the contract or the brainstorm)
+
+======================================================================
+## Subject: B1 2026-12-07 PM
+
+DONE:
+- Team: Hungarian survival deck, 24 cards, each with the exact source line. The app works on a phone (pocket-quiz.html, offline).
+- My deck: en-internet – not done yet (0 cards): the word list is still empty.
+- My feature: QR share (features/qr.js). The "Share deck (QR)" button shows the current deck as a QR code; the QR library is inside the repo (offline). I know it works because the Hungarian deck (24 cards, 2637 of 2953 bytes) becomes a QR code, and a deck that is too big shows a clear message.
+DID MYSELF WITHOUT AI:
+- (YOU WRITE)
+WHAT I LEARNED:
+- (YOU WRITE: one sentence about the contract or the brainstorm)
+
+======================================================================
+## Subject: B2 2026-12-07 PM
+
+DONE:
+- Team: Hungarian survival deck, 24 cards, each with the exact source line. The app works on a phone (pocket-quiz.html, offline).
+- My deck: en-work – not done yet (only the 4 starter lines from the task sheet, 0 cards).
+- My feature: Design (style.css): CSS variables, light and dark mode, buttons at least 44 px, readable at 390 px. I know it works because (CHECK FIRST, then keep or change: switch the phone to dark mode – does the app follow? are the buttons easy to tap?).
+DID MYSELF WITHOUT AI:
+- (YOU WRITE)
+WHAT I LEARNED:
+- (YOU WRITE: one sentence about the contract or the brainstorm)
+
+======================================================================
+## Subject: TEAM 2026-12-07 DEMO   (one e-mail from the team, by 16:30)
+
+Hi Andris,
+
+Attached: (screen recording, max 1 min, OR 3 screenshots from a phone: the Hungarian deck,
+the studio dictionary if it exists, the study pet, the QR code. No faces, names or voices.)
 
 A1 explains B1's feature (QR share):
-(A1 writes this, 3–4 sentences, WITHOUT AI)
+(A1 WRITES, 3–4 sentences, WITHOUT AI)
 — A1
 
 B1 explains A1's feature (Study pet):
-(B1 writes this, WITHOUT AI)
+(B1 WRITES, WITHOUT AI)
 — B1
 
 A2 explains B2's feature (Design):
-(A2 writes this, WITHOUT AI)
+(A2 WRITES, WITHOUT AI)
 — A2
 
 B2 explains A2's feature (Deck tools):
-(B2 writes this, WITHOUT AI)
+(B2 WRITES, WITHOUT AI)
 — B2
 
 One brainstorm idea that the AI made better, and how:
-- 
+- (YOU WRITE)
 
-Repo: <link>
-Features turned off (with the reason):
-- none / <feature>: <reason>
+Repo: (link)
+Features turned off: none – all four features are merged and work.
+Not finished: (write it honestly, e.g. "the studio dictionary: our word lists are not done")

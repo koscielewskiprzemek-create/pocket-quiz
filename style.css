@@ -1,0 +1,82 @@
+/* Pocket Quiz – design (owner: B2)
+   All colours and font sizes are CSS variables. Features use only these variables,
+   e.g. var(--color-main). Change a colour here, and the whole app follows. */
+
+:root {
+  color-scheme: light dark;
+
+  /* colours – light mode */
+  --color-main: #3b5bdb;      /* brand colour, links, progress, outline buttons */
+  --color-bg: #f4f6fb;        /* page background */
+  --color-card: #ffffff;      /* card and panel background */
+  --color-text: #1f2430;      /* normal text */
+  --color-muted: #5c6478;     /* hints, status line */
+  --color-border: #dde2ee;    /* lines, empty progress bar */
+  --color-good: #22762f;      /* "I knew it" (white text on it: contrast > 5:1) */
+  --color-again: #b23c0c;     /* "Not yet", warnings (white text on it: contrast > 5:1) */
+  --color-warn: #b23c0c;      /* warning text on the page background */
+  --color-on-main: #ffffff;   /* text on coloured buttons */
+  --shadow: 0 6px 20px rgba(20, 30, 60, 0.08);
+
+  /* font sizes */
+  --font-size: 1rem;
+  --font-size-title: 1.4rem;
+  --font-size-card: 1.6rem;
+  --font-size-answer: 1.3rem;
+
+  /* sizes */
+  --tap-size: 48px;           /* minimum button height (at least 44 px) */
+  --radius: 12px;
+}
+
+/* dark mode: follows the phone's setting */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-main: #8ea2ff;
+    --color-bg: #12151c;
+    --color-card: #1c212c;
+    --color-text: #eef1f7;
+    --color-muted: #a3abbd;
+    --color-border: #343b4b;
+    --color-good: #22762f;
+    --color-again: #b23c0c;
+    --color-warn: #f2925f;
+    --color-on-main: #10131a;
+    --shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+  }
+}
+
+/* buttons: big enough for a thumb */
+button,
+select {
+  min-height: var(--tap-size);
+  border-radius: var(--radius);
+}
+
+button {
+  color: var(--color-on-main);
+}
+
+#btn-knew,
+#btn-notyet {
+  color: #ffffff; /* white on green / orange is readable in both modes */
+}
+
+#card {
+  box-shadow: var(--shadow);
+}
+
+/* small phones (390 px and less): a bit smaller text, same tap size */
+@media (max-width: 390px) {
+  :root {
+    --font-size-title: 1.25rem;
+    --font-size-card: 1.4rem;
+    --font-size-answer: 1.15rem;
+  }
+  main { padding-left: 12px; padding-right: 12px; }
+}
+
+/* people who don't want animations */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}

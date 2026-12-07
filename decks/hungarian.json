@@ -1,0 +1,176 @@
+{
+  "deck": "hungarian",
+  "title": "Hungarian survival",
+  "owner": "team",
+  "lang": "hu",
+  "cards": [
+    {
+      "id": "hungarian-001",
+      "front": "Hi / Bye (informal)",
+      "back": "Szia (SEE-ya)",
+      "source": "Hi / Bye (informal) | Szia | SEE-ya",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-002",
+      "front": "Good day (polite)",
+      "back": "Jó napot! (yoh NAH-pot)",
+      "source": "Good day (polite) | Jó napot! | yoh NAH-pot",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-003",
+      "front": "Good morning",
+      "back": "Jó reggelt! (yoh REG-gelt)",
+      "source": "Good morning | Jó reggelt! | yoh REG-gelt",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-004",
+      "front": "Goodbye (polite)",
+      "back": "Viszontlátásra! (VEE-sont-lah-tahsh-ra)",
+      "source": "Goodbye (polite) | Viszontlátásra! | VEE-sont-lah-tahsh-ra",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-005",
+      "front": "Thank you",
+      "back": "Köszönöm (KUH-suh-nuhm)",
+      "source": "Thank you | Köszönöm | KUH-suh-nuhm",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-006",
+      "front": "Please (when asking)",
+      "back": "Kérem (KAY-rem)",
+      "source": "Please (when asking) | Kérem | KAY-rem",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-007",
+      "front": "Here you are / Pardon?",
+      "back": "Tessék (TESH-shayk)",
+      "source": "Here you are / Pardon? | Tessék | TESH-shayk",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-008",
+      "front": "Yes / No",
+      "back": "Igen / Nem (EE-gen / nem)",
+      "source": "Yes / No | Igen / Nem | EE-gen / nem",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-009",
+      "front": "Sorry / Excuse me",
+      "back": "Bocsánat (BO-chah-not)",
+      "source": "Sorry / Excuse me | Bocsánat | BO-chah-not",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-010",
+      "front": "I don't understand",
+      "back": "Nem értem (nem AYR-tem)",
+      "source": "I don't understand | Nem értem | nem AYR-tem",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-011",
+      "front": "Do you speak English?",
+      "back": "Beszél angolul? (BE-sayl ON-go-lool)",
+      "source": "Do you speak English? | Beszél angolul? | BE-sayl ON-go-lool",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-012",
+      "front": "How much is it?",
+      "back": "Mennyibe kerül? (MEN-nyee-beh KE-rewl)",
+      "source": "How much is it? | Mennyibe kerül? | MEN-nyee-beh KE-rewl",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-013",
+      "front": "The bill, please",
+      "back": "A számlát, kérem (o SAHM-laht KAY-rem)",
+      "source": "The bill, please | A számlát, kérem | o SAHM-laht KAY-rem",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-014",
+      "front": "Where is the …?",
+      "back": "Hol van a …? (hol von o)",
+      "source": "Where is the …? | Hol van a …? | hol von o",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-015",
+      "front": "Toilet",
+      "back": "mosdó / WC (MOSH-doh / VAY-tsay)",
+      "source": "Toilet | mosdó / WC | MOSH-doh / VAY-tsay",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-016",
+      "front": "Entrance / Exit",
+      "back": "Bejárat / Kijárat (BE-yah-rot / KEE-yah-rot)",
+      "source": "Entrance / Exit | Bejárat / Kijárat | BE-yah-rot / KEE-yah-rot",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-017",
+      "front": "Push / Pull (on doors)",
+      "back": "Tolni / Húzni (TOL-nee / HOOZ-nee)",
+      "source": "Push / Pull (on doors) | Tolni / Húzni | TOL-nee / HOOZ-nee",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-018",
+      "front": "Open / Closed",
+      "back": "Nyitva / Zárva (NYIT-vo / ZAHR-vo)",
+      "source": "Open / Closed | Nyitva / Zárva | NYIT-vo / ZAHR-vo",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-019",
+      "front": "Ticket / Monthly pass",
+      "back": "jegy / bérlet (yedj / BAYR-let)",
+      "source": "Ticket / Monthly pass | jegy / bérlet | yedj / BAYR-let",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-020",
+      "front": "Next stop",
+      "back": "Következő megálló (KUH-vet-ke-zuh MEG-ahl-loh)",
+      "source": "Next stop | Következő megálló | KUH-vet-ke-zuh MEG-ahl-loh",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-021",
+      "front": "Help!",
+      "back": "Segítség! (SHE-geet-shayg)",
+      "source": "Help! | Segítség! | SHE-geet-shayg",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-022",
+      "front": "Water",
+      "back": "víz (veez)",
+      "source": "Water | víz | veez",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-023",
+      "front": "Cheers!",
+      "back": "Egészségedre! (EH-gays-shay-ged-reh)",
+      "source": "Cheers! | Egészségedre! | EH-gays-shay-ged-reh",
+      "type": "survival"
+    },
+    {
+      "id": "hungarian-024",
+      "front": "Emergency number (EU)",
+      "back": "112",
+      "source": "Emergency number (EU) | 112 | –",
+      "type": "survival"
+    }
+  ]
+}

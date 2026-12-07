@@ -1,0 +1,4 @@
+# A1 – deck en-web (Web, HTML & JavaScript). Write BY HAND, no AI. At least 10 lines.
+# Where to look: DevTools, HTML/CSS/JS docs, your own code.
+# Format: word | the sentence where I saw it | where
+# No names, no e-mail addresses. Delete these # lines when you are done.

@@ -1,0 +1,4 @@
+# A2 – deck en-python (Python, files & error messages). Write BY HAND, no AI. At least 10 lines.
+# Where to look: Python errors and warnings, library docs, your own code.
+# Format: word | the sentence where I saw it | where
+# No names, no e-mail addresses. Delete these # lines when you are done.

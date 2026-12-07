@@ -1,0 +1,10 @@
+# B2 – deck en-work (Workplace & customer communication). Write BY HAND, no AI. At least 10 lines.
+# Where to look: e-mails, status reports, website texts.
+# Format: word | the sentence where I saw it | where
+# No names, no e-mail addresses. Delete these # lines when you are done.
+#
+# Starter list from the task sheet (you may keep these 4 lines, then add your own 10+):
+Could you clarify what you mean by …? | Could you clarify what you mean by "done"? | workplace phrase
+I'm blocked because … | I'm blocked because I need access to the sample files. | status e-mail
+I suggest A, because … | I suggest A, because it is faster to test. | status e-mail
+Let me double-check. | Let me double-check the numbers before I send it. | workplace phrase

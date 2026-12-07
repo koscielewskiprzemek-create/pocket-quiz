@@ -1,0 +1,4 @@
+# B1 – deck en-internet (Internet, servers & APIs). Write BY HAND, no AI. At least 10 lines.
+# Where to look: robots.txt, HTTP, crawler and API docs, your own code.
+# Format: word | the sentence where I saw it | where
+# No names, no e-mail addresses. Delete these # lines when you are done.

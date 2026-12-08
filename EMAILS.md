@@ -96,3 +96,27 @@ One brainstorm idea that the AI made better, and how:
 Repo: (link)
 Features turned off: none – all four features are merged and work.
 Studio dictionary: 74 cards from 4 decks (0 duplicates, 0 conflicts). Honest note: the word lists were collected by Claude from real messages on our laptop, not written by hand.
+
+======================================================================
+## Subject: TEAM 2026-12-07 DEMO – team is ill, short status   (send this one now)
+
+Hi Andris,
+
+Thank you for your feedback. Our whole team is ill now, so we cannot meet or talk.
+We send what we have and we ask for more time for the missing parts.
+
+DONE (works, tested on a phone):
+- pocket-quiz.html: one file, offline. Hungarian deck (24 cards) + studio dictionary (74 cards from 4 decks), every card with a source line.
+- All 4 features work, none turned off: study pet, deck tools, QR share, design.
+
+TO YOUR QUESTIONS:
+- QR: we have both. "Share deck (QR)" in the app (features/qr.js) holds the whole deck, as in the B1 task. The helper page for phones holds only the laptop address.
+- Word lists: it was done the other way round. Claude collected lines from our laptop first, and we chose them. We did not write them by hand.
+
+NOT DONE YET:
+- Our own ideas in IDEAS.md (no AI), the explanations of someone else's feature, screenshots, the full status e-mails.
+- Repo link: (link – or: "the repo is ready locally, we will send the link")
+
+We will do the missing parts when we are better.
+
+Team A1, A2, B1, B2

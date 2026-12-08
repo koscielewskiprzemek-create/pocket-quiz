@@ -115,7 +115,7 @@ TO YOUR QUESTIONS:
 
 NOT DONE YET:
 - Our own ideas in IDEAS.md (no AI), the explanations of someone else's feature, screenshots, the full status e-mails.
-- Repo link: (link – or: "the repo is ready locally, we will send the link")
+- Repo: https://github.com/koscielewskiprzemek-create/pocket-quiz
 
 We will do the missing parts when we are better.
 

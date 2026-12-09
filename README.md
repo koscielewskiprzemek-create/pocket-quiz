@@ -48,6 +48,7 @@ Send `pocket-quiz.html` to the phone and open it in the browser.
 **QR share** (`features/qr.js`, B1, library: `features/lib/qrcode.js`, MIT)
 - What: "Share deck (QR)" shows the current deck as a QR code; if the deck is too big for one code, it says so with the numbers.
 - Test: open the Hungarian deck → Share → a QR code (24 cards, 2637 of 2953 bytes). The studio dictionary (40+ cards) is too big → clear message.
+- Import (the other side): "Import deck (QR)" → "Scan with camera" (Chrome on Android) reads the code from another phone and opens the deck. Other browsers: scan the code with the camera app, copy the text (it starts with `PQ1:`) and paste it.
 
 > **Two different QR codes – don't mix them up:**
 > - **In the app, "Share deck (QR)"** (`features/qr.js`): the QR code holds **the deck itself** (all cards). This is the B1 feature from the task sheet.

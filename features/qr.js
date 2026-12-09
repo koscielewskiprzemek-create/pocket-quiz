@@ -5,6 +5,8 @@
 // Inside the code: "PQ1:" + a short JSON form of the deck (see pack() below), so more cards fit.
 // One QR code holds at most 2953 bytes (version 40, error correction L). If the deck is bigger,
 // the app says so clearly.
+// "Import deck (QR)" is the other side: scan with the camera (Chrome on Android has a built-in
+// QR reader, BarcodeDetector) or paste the text from the code. The deck then opens in the app.
 (function () {
   "use strict";
 
@@ -33,7 +35,7 @@
       })]);
   }
 
-  // The other side (for import later): turns the QR text back into a contract deck.
+  // The other side (import): turns the QR text back into a contract deck.
   function unpack(text) {
     if (text.indexOf(PREFIX) !== 0) throw new Error("This QR code is not a Pocket Quiz deck.");
     var a = JSON.parse(text.slice(PREFIX.length));
@@ -120,4 +122,105 @@
   }
 
   PocketQuiz.addButton("Share deck (QR)", share);
+
+  // ---------- import (the other side): camera or pasted text -> deck ----------
+  var canScan = "BarcodeDetector" in window && !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia);
+
+  var imp = document.createElement("div");
+  imp.hidden = true;
+  imp.setAttribute("role", "dialog");
+  imp.setAttribute("aria-modal", "true");
+  imp.setAttribute("aria-label", "Import deck");
+  imp.style.cssText = panel.style.cssText;
+  imp.innerHTML =
+    '<div style="background:var(--color-card,#fff);color:var(--color-text,#222);border-radius:18px;' +
+    'padding:20px;width:100%;max-width:420px;text-align:center;box-shadow:var(--shadow,none);">' +
+    '<h2 style="margin:0 0 6px;font-size:1.2rem;">Import a deck</h2>' +
+    '<p class="imp-help" style="margin:0 0 12px;color:var(--color-muted,#555);font-size:0.95rem;"></p>' +
+    '<video playsinline muted hidden style="width:100%;border-radius:12px;background:#000;margin-bottom:10px;"></video>' +
+    '<button type="button" class="imp-camera" style="width:100%;margin-bottom:10px;">Scan with camera</button>' +
+    '<textarea rows="4" aria-label="Text from the QR code" placeholder="PQ1:[...]" style="width:100%;font:inherit;' +
+    'font-size:0.9rem;padding:8px;border-radius:10px;border:1px solid var(--color-border,#ccc);' +
+    'background:var(--color-bg,#fff);color:inherit;"></textarea>' +
+    '<p class="imp-msg" role="status" style="min-height:1.4em;margin:8px 0;font-size:0.9rem;color:var(--color-warn,#b23c0c);"></p>' +
+    '<div style="display:flex;gap:10px;"><button type="button" class="imp-load" style="flex:1;">Load deck</button>' +
+    '<button type="button" class="imp-close" style="flex:1;">Close</button></div></div>';
+  document.body.appendChild(imp);
+
+  var help = imp.querySelector(".imp-help");
+  var video = imp.querySelector("video");
+  var cameraBtn = imp.querySelector(".imp-camera");
+  var input = imp.querySelector("textarea");
+  var msg = imp.querySelector(".imp-msg");
+  var stream = null;
+
+  help.textContent = canScan
+    ? "Scan a Pocket Quiz QR code with the camera, or paste the text from the code."
+    : "This browser cannot scan with the camera. Scan the code with your phone's camera app, copy the text and paste it here.";
+  cameraBtn.hidden = !canScan;
+
+  function stopCamera() {
+    if (stream) stream.getTracks().forEach(function (t) { t.stop(); });
+    stream = null;
+    video.hidden = true;
+    video.srcObject = null;
+  }
+
+  function closeImport() { stopCamera(); imp.hidden = true; }
+
+  function loadFromText(raw) {
+    try {
+      var deck = unpack(String(raw).trim());
+      if (!Array.isArray(deck.cards) || deck.cards.length === 0) throw new Error("the deck has no cards.");
+      PocketQuiz.loadDeck(deck);
+      closeImport();
+    } catch (err) {
+      msg.textContent = "Could not load it: " + (err && err.message ? err.message : err);
+    }
+  }
+
+  function cameraError(err) {
+    stopCamera();
+    msg.textContent = "Camera not available: " + (err && err.message ? err.message : err) +
+      ". Paste the text from the code instead.";
+  }
+
+  function scan() {
+    msg.textContent = "";
+    var detector;
+    try { detector = new BarcodeDetector({ formats: ["qr_code"] }); } catch (err) { cameraError(err); return; }
+
+    function look() {
+      if (!stream) return; // the panel was closed
+      detector.detect(video).then(function (codes) {
+        if (codes.length) {
+          input.value = codes[0].rawValue;
+          stopCamera();
+          loadFromText(input.value);
+        } else {
+          setTimeout(look, 250); // try again 4 times a second
+        }
+      }).catch(cameraError);
+    }
+
+    navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" } }).then(function (s) {
+      stream = s;
+      video.srcObject = s;
+      video.hidden = false;
+      return video.play();
+    }).then(look).catch(cameraError);
+  }
+
+  cameraBtn.addEventListener("click", scan);
+  imp.querySelector(".imp-load").addEventListener("click", function () { loadFromText(input.value); });
+  imp.querySelector(".imp-close").addEventListener("click", closeImport);
+  imp.addEventListener("click", function (e) { if (e.target === imp) closeImport(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !imp.hidden) closeImport(); });
+
+  PocketQuiz.addButton("Import deck (QR)", function () {
+    msg.textContent = "";
+    input.value = "";
+    imp.hidden = false;
+    (canScan ? cameraBtn : input).focus();
+  });
 })();
